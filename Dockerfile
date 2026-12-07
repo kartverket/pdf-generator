@@ -1,4 +1,4 @@
-FROM gotenberg/gotenberg:9.11.0-chromium@sha256:e9132d14d22f29bdd2dd88f66eb36b1de5164e98a9b596bc47b0bcd5e15035e8
+FROM gotenberg/gotenberg:9.12.0-chromium@sha256:ba65b2fee2749b6e55e3bdb60d4ea5f55f970a0182cd06dd37e54527f0550a49
 
 USER root
 
